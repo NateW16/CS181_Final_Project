@@ -1,0 +1,211 @@
+Overall,Team,Player,Nat,Pos,Age,To,Amateur Team,GP,G,A,PTS,+/-,PIM,GPG,W,L,T/O,SV%,GAA,PS,-9999
+1,New York Islanders,John Tavares,CA,C,18,2027,London Knights (OHL),1289,531,668,1199,-63,557,,,,,,,136.8,tavarjo01
+2,Tampa Bay Lightning,Victor Hedman,SE,D,18,2027,MODO Hockey (Sweden),1190,176,641,817,195,786,,,,,,,139.2,hedmavi01
+3,Colorado Avalanche,Matt Duchene,CA,C,18,2026,Brampton Battalion (OHL),1195,387,549,936,-67,306,,,,,,,98.8,duchema01
+4,Atlanta Thrashers,Evander Kane,CA,LW,18,2026,Vancouver Giants (WHL),1001,339,309,648,-70,1278,,,,,,,71.6,kaneev01
+5,Los Angeles Kings,Brayden Schenn,CA,C,18,2027,Brandon Wheat Kings (WHL),1134,303,441,744,-77,701,,,,,,,73.9,schenbr01
+6,Phoenix Coyotes,Oliver Ekman-Larsson,SE,D,18,2027,Leksands IF (Sweden-2),1167,156,386,542,-116,774,,,,,,,95.3,ekmanol01
+7,Toronto Maple Leafs,Nazem Kadri,CA,C,18,2027,London Knights (OHL),1094,332,453,785,-77,816,,,,,,,81.0,kadrina01
+8,Dallas Stars,Scott Glennie,CA,RW,18,2012,Brandon Wheat Kings (WHL),1,0,0,0,0,2,,,,,,,0.0,glennsc01
+9,Ottawa Senators,Jared Cowen,CA,D,18,2016,Spokane Chiefs (WHL),249,15,31,46,-7,174,,,,,,,9.3,cowenja01
+10,Edmonton Oilers,Magnus Paajarvi,SE,LW,18,2019,Timra IK (Sweden),467,62,62,124,-54,78,,,,,,,8.2,paajama01
+11,Nashville Predators,Ryan Ellis,CA,D,18,2022,Windsor Spitfires (OHL),566,76,199,275,116,189,,,,,,,59.1,ellisry01
+12,New York Islanders,Calvin de Haan,CA,D,18,2025,Oshawa Generals (OHL),679,24,125,149,-6,249,,,,,,,30.0,dehaaca01
+13,Buffalo Sabres,Zack Kassian,CA,RW,18,2023,Peterborough Petes (OHL),661,92,111,203,-55,913,,,,,,,15.9,kassiza01
+14,Florida Panthers,Dmitry Kulikov,RU,D,18,2027,Drummondville Voltigeurs (QMJHL),1069,51,201,252,-31,655,,,,,,,50.8,kulikdm01
+15,Anaheim Ducks,Peter Holland,CA,C,18,2018,Guelph Storm (OHL),266,36,49,85,-38,112,,,,,,,6.5,hollape01
+16,Minnesota Wild,Nick Leddy,US,D,18,2026,Eden Priarie HS (High-MN),1074,76,347,423,-45,209,,,,,,,69.5,leddyni01
+17,St. Louis Blues,David Rundblad,SE,D,18,2016,Skelleftea AIK (Sweden),113,4,21,25,-6,30,,,,,,,4.2,rundbda01
+18,Montreal Canadiens,Louis Leblanc,CA,C,18,2014,Omaha Lancers (USHL),50,5,5,10,4,32,,,,,,,1.1,leblalo01
+19,New York Rangers,Chris Kreider,US,C,18,2027,Phillips Andover Academy (High-MA),977,351,290,641,121,615,,,,,,,79.1,kreidch01
+20,New Jersey Devils,Jacob Josefson,SE,C,18,2018,Djurgardens IF (Sweden),315,20,44,64,-21,84,,,,,,,3.5,josefja01
+21,Columbus Blue Jackets,John Moore,US,D,18,2022,Chicago Steel (USHL),544,38,80,118,-35,227,,,,,,,26.6,moorejo01
+22,Vancouver Canucks,Jordan Schroeder,US,C,18,2018,Minnesota (WCHA),165,18,24,42,5,14,,,,,,,4.2,schrojo01
+23,Calgary Flames,Tim Erixon,US,D,18,2015,Skelleftea AIK (Sweden),93,2,12,14,-3,38,,,,,,,3.1,erixoti01
+24,Washington Capitals,Marcus Johansson,SE,C/W,18,2026,Farjestad BK (Sweden),1058,200,366,566,-54,166,,,,,,,51.4,johanma03
+25,Boston Bruins,Jordan Caron,CA,RW,18,2016,Rimouski Oceanic (QMJHL),157,12,16,28,-9,78,,,,,,,1.1,caronjo01
+26,Anaheim Ducks,Kyle Palmieri,US,RW,18,2027,USA U-18 Development Team (USDP/NAHL),948,280,274,554,-23,451,,,,,,,64.1,palmiky01
+27,Carolina Hurricanes,Philippe Paradis,CA,C,18,,Shawinigan Cataractes (QMJHL),,,,,,,,,,,,,,paradph01
+28,Chicago Blackhawks,Dylan Olsen,US,D,18,2016,Camrose (AJHL),124,5,17,22,-16,36,,,,,,,3.6,olsendy01
+29,Tampa Bay Lightning,Carter Ashton,CA,RW,18,2015,Lethbridge Hurricanes (WHL),54,0,3,3,-12,32,,,,,,,-0.9,ashtoca01
+30,Pittsburgh Penguins,Simon Despres,CA,D,18,2017,Saint John Sea Dogs (QMJHL),193,6,37,43,31,150,,,,,,,11.4,desprsi01
+31,New York Islanders,Mikko Koskinen,FI,G,21,2022,Blues (Finland),168,0,4,4,0,6,168,85,60,13,.906,3.01,26.6,koskimi01
+32,Detroit Red Wings,Landon Ferraro,CA,C,18,2018,Red Deer Rebels (WHL),77,7,5,12,-9,29,,,,,,,0.4,ferrala01
+33,Colorado Avalanche,Ryan O'Reilly,CA,C,18,2027,Erie Otters (OHL),1266,339,592,931,-20,232,,,,,,,92.3,oreilry01
+34,Atlanta Thrashers,Carl Klingberg,SE,LW,18,2015,Frolunda HC Jr. (Sweden Jr.),12,1,0,1,0,4,,,,,,,0.1,klingca01
+35,Los Angeles Kings,Kyle Clifford,CA,LW,18,2023,Barrie Colts (OHL),753,66,78,144,-22,905,,,,,,,10.5,cliffky01
+36,Phoenix Coyotes,Chris Brown,US,C,18,2016,USA U-18 Development Team (USDP/NAHL),23,2,1,3,1,21,,,,,,,0.3,brownch01
+37,Anaheim Ducks,Mat Clark,US,D,18,2015,Brampton Battalion (OHL),9,0,1,1,0,6,,,,,,,0.2,clarkma01
+38,Dallas Stars,Alex Chiasson,CA,RW,18,2023,Des Moines Buccaneers (USHL),651,120,113,233,-44,359,,,,,,,21.0,chiasal01
+39,Ottawa Senators,Jakob Silfverberg,SE,LW,18,2024,Brynas IF Jr. (Sweden Jr.),820,168,205,373,5,264,,,,,,,37.1,silfvja01
+40,Edmonton Oilers,Anton Lander,SE,C,18,2017,Timra IK (Sweden),215,10,25,35,-41,56,,,,,,,-0.6,landean01
+41,Nashville Predators,Zach Budish,US,RW,18,,Edina HS (High-MN),,,,,,,,,,,,,,budisza01
+42,Nashville Predators,Charles-Olivier Roussel,CA,D,18,,Shawinigan Cataractes (QMJHL),,,,,,,,,,,,,,roussch01
+43,San Jose Sharks,William Wrenn,US,D,18,,USA U-18 Development Team (USDP/NAHL),,,,,,,,,,,,,,wrennwi01
+44,Florida Panthers,Drew Shore,US,C,18,2021,USA U-18 Development Team (USDP/NAHL),98,9,17,26,-20,30,,,,,,,1.1,shoredr01
+45,Atlanta Thrashers,Jeremy Morin,US,LW,18,2015,USA U-18 Development Team (USDP/NAHL),82,10,12,22,8,69,,,,,,,2.4,morinje01
+46,Ottawa Senators,Robin Lehner,SE,G,18,2022,Frolunda HC Jr. (Sweden Jr.),364,0,6,6,0,36,364,152,141,49,.917,2.71,70.5,lehnero01
+47,New York Rangers,Ethan Werek,CA,C,18,,Kingston Frontenacs (OHL),,,,,,,,,,,,,,wereket01
+48,St. Louis Blues,Brett Ponich,CA,D,18,,Portland Winter Hawks (WHL),,,,,,,,,,,,,,ponicbr01
+49,Colorado Avalanche,Stefan Elliott,CA,D,18,2019,Saskatoon Blades (WHL),87,8,17,25,-5,16,,,,,,,4.8,elliost01
+50,Toronto Maple Leafs,Kenny Ryan,US,RW,18,,USA U-18 Development Team (USDP/NAHL),,,,,,,,,,,,,,ryanke01
+51,Carolina Hurricanes,Brian Dumoulin,US,D,18,2027,New Hampshire (EJHL),818,32,171,203,93,231,,,,,,,44.4,dumoubr01
+52,Tampa Bay Lightning,Richard Panik,SK,RW,18,2022,HC Ocelari Trinec (Czech),521,88,107,195,8,274,,,,,,,19.4,panikri01
+53,Vancouver Canucks,Anton Rodin,SE,RW,18,2017,Brynas IF Jr. (Sweden Jr.),3,0,1,1,1,0,,,,,,,0.1,rodinan01
+54,New Jersey Devils,Eric Gelinas,CA,D,18,2017,Lewiston MAINEiacs (QMJHL),189,14,41,55,-16,92,,,,,,,11.4,geliner01
+55,Washington Capitals,Dmitry Orlov,RU,D,18,2027,Metallurg Novokuznetsk (Russia),985,82,302,384,90,407,,,,,,,71.1,orlovdm01
+56,Columbus Blue Jackets,Kevin Lynch,US,C,18,,USA U-18 Development Team (USDP/NAHL),,,,,,,,,,,,,,lynchke01
+57,San Jose Sharks,Taylor Doherty,CA,D,18,,Kingston Frontenacs (OHL),,,,,,,,,,,,,,doherta01
+58,Toronto Maple Leafs,Jesse Blacker,CA,D,18,2015,Windsor Spitfires (OHL),1,0,0,0,-2,0,,,,,,,-0.2,blackje01
+59,Chicago Blackhawks,Brandon Pirri,CA,C,18,2021,Georgetown (OJHL),276,72,49,121,5,91,,,,,,,15.3,pirribr01
+60,Detroit Red Wings,Tomas Tatar,SK,C,18,2025,HKM Zvolen (Slovakia),927,227,269,496,43,316,,,,,,,56.2,tatarto01
+61,Pittsburgh Penguins,Philip Samuelsson,SE,D,18,2016,Chicago Steel (USHL),13,0,0,0,-4,2,,,,,,,-0.1,samueph01
+62,New York Islanders,Anders Nilsson,SE,G,19,2020,Lulea HF Jr. (Sweden Jr.),161,0,3,3,0,6,161,59,74,15,.907,3.06,25.2,nilssan01
+63,Pittsburgh Penguins,Ben Hanowski,US,W,18,2014,Little Falls HS (High-MN),16,1,2,3,-2,2,,,,,,,0.1,hanowbe01
+64,Colorado Avalanche,Tyson Barrie,CA,D,18,2025,Kelowna Rockets (WHL),822,110,398,508,-82,263,,,,,,,73.1,barrity01
+65,Montreal Canadiens,Joonas Nattinen,FI,C,18,2014,Blues Jr. (Finland Jr.),1,0,0,0,0,0,,,,,,,0.0,nattijo01
+66,Buffalo Sabres,Brayden McNabb,CA,D,18,2027,Kootenay Ice (WHL),919,39,165,204,169,583,,,,,,,55.5,mcnabbr01
+67,Florida Panthers,Josh Birkholz,US,RW,18,,Fargo Force (USHL),,,,,,,,,,,,,,birkhjo01
+68,Toronto Maple Leafs,Jamie Devane,CA,LW,18,2014,Plymouth Whalers (OHL),2,0,0,0,-1,0,,,,,,,-0.1,devanja01
+69,Dallas Stars,Reilly Smith,CA,RW,18,2026,St. Michael's (OJHL),988,242,337,579,128,238,,,,,,,63.8,smithre01
+70,Nashville Predators,Taylor Beck,CA,RW,18,2017,Guelph Storm (OHL),92,11,12,23,-9,32,,,,,,,1.6,beckta01
+71,Edmonton Oilers,Troy Hesketh,US,D,18,,Minnetonka HS (High-MN),,,,,,,,,,,,,,hesketr01
+72,Nashville Predators,Michael Latta,CA,C,18,2016,Guelph Storm (OHL),113,4,13,17,4,130,,,,,,,1.0,lattami01
+73,New Jersey Devils,Alexander Urbom,SE,D,18,2014,Djurgardens IF (Sweden),34,3,1,4,-1,28,,,,,,,1.4,urbomal01
+74,Calgary Flames,Ryan Howse,CA,LW,18,,Chilliwack Bruins (WHL),,,,,,,,,,,,,,howsery01
+75,Detroit Red Wings,Andrej Nestrasil,CZ,RW,18,2017,Victoriaville Tigres (QMJHL),128,17,31,48,0,18,,,,,,,5.1,nestran01
+76,Anaheim Ducks,Igor Bobkov,RU,G,18,,Metallurg Magnitogorsk 2 (Russia-3),,,,,,,,,,,,,,bobkoig01
+77,Minnesota Wild,Matt Hackett,CA,G,19,2015,Plymouth Whalers (OHL),26,0,0,0,0,0,26,4,17,2,.906,3.11,3.6,hackema01
+78,St. Louis Blues,Sergei Andronov,RU,RW,20,,Lada Togliatti (Russia),,,,,,,,,,,,,,androse01
+79,Montreal Canadiens,Mac Bennett,US,D,18,,Hotchkiss School (High-CT),,,,,,,,,,,,,,bennema02
+80,New York Rangers,Ryan Bourque,US,C,18,2015,USA U-18 Development Team (USDP/NAHL),1,0,0,0,-1,0,,,,,,,-0.1,bourqry01
+81,Philadelphia Flyers,Adam Morrison,CA,G,18,,Saskatoon Blades (WHL),,,,,,,,,,,,,,morriad01
+82,Edmonton Oilers,Cameron Abney,CA,RW,18,,Everett Silvertips (WHL),,,,,,,,,,,,,,abneyca01
+83,Vancouver Canucks,Kevin Connauton,CA,D,19,2022,Western Michigan (CCHA),360,28,52,80,5,188,,,,,,,18.2,connake01
+84,Los Angeles Kings,Nicolas Deslauriers,CA,D,18,2027,Rouyn-Noranda Huskies (QMJHL),725,56,54,110,-108,825,,,,,,,2.0,deslani01
+85,Washington Capitals,Cody Eakin,CA,C,18,2022,Swift Current Broncos (WHL),701,110,146,256,-25,278,,,,,,,20.5,eakinco01
+86,Boston Bruins,Ryan Button,CA,D,18,,Prince Albert Raiders (WHL),,,,,,,,,,,,,,buttory01
+87,Philadelphia Flyers,Simon Bertilsson,SE,D,18,,Brynas IF (Sweden),,,,,,,,,,,,,,bertisi01
+88,Carolina Hurricanes,Mattias Lindstrom,SE,LW,18,,Skelleftea AIK Jr. (Sweden Jr.),,,,,,,,,,,,,,lindsma01
+89,Chicago Blackhawks,Dan Delisle,US,C/LW,18,,Totino Grace HS (High-MN),,,,,,,,,,,,,,delisda01
+90,Detroit Red Wings,Gleason Fournier,CA,D,18,,Rimouski Oceanic (QMJHL),,,,,,,,,,,,,,fourngl01
+91,Phoenix Coyotes,Mike Lee,US,G,18,,Fargo Force (USHL),,,,,,,,,,,,,,leemi01
+92,New York Islanders,Casey Cizikas,CA,C,18,2027,Mississauga St. Michael's Majors (OHL),1010,126,160,286,4,467,,,,,,,22.3,cizikca01
+93,Tampa Bay Lightning,Alex Hutchings,CA,LW,18,,Barrie Colts (OHL),,,,,,,,,,,,,,hutchal01
+94,Columbus Blue Jackets,David Savard,CA,D,18,2025,Moncton Wildcats (QMJHL),870,54,188,242,-29,467,,,,,,,46.3,savarda01
+95,Los Angeles Kings,Jean-Francois Berube,CA,G,18,2022,Montreal Juniors (QMJHL),40,0,1,1,0,0,40,12,12,4,.898,3.51,4.5,berubje02
+96,Los Angeles Kings,Linden Vey,CA,RW,18,2017,Medicine Hat Tigers (WHL),138,14,30,44,-19,24,,,,,,,2.7,veyli01
+97,Phoenix Coyotes,Jordan Szwarz,CA,RW,18,2020,Saginaw Spirit (OHL),50,4,3,7,-12,25,,,,,,,-0.1,szwarjo01
+98,Nashville Predators,Craig Smith,US,C,20,2025,Waterloo Black Hawks (USHL),987,220,232,452,88,395,,,,,,,52.5,smithcr01
+99,Edmonton Oilers,Kyle Bigos,US,D,20,,Vernon (BCHL),,,,,,,,,,,,,,bigosky01
+100,Ottawa Senators,Chris Wideman,US,D,19,2023,Miami (Ohio) (CCHA),291,20,58,78,-27,252,,,,,,,11.9,widemch01
+101,Edmonton Oilers,Toni Rajala,FI,LW,18,,Ilves Jr. (Finland Jr.),,,,,,,,,,,,,,rajalto01
+102,Nashville Predators,Mattias Ekholm,SE,D,19,2027,Mora IK (Sweden-2),999,96,322,418,247,494,,,,,,,91.2,ekholma01
+103,Minnesota Wild,Kris Foucault,CA,LW,18,2012,Calgary Hitmen (WHL),1,0,0,0,0,0,,,,,,,0.0,foucakr01
+104,Buffalo Sabres,Marcus Foligno,US,LW,18,2027,Sudbury Wolves (OHL),952,149,191,340,37,967,,,,,,,31.4,foligma01
+105,Phoenix Coyotes,Justin Weller,CA,D,18,,Red Deer Rebels (WHL),,,,,,,,,,,,,,welleju01
+106,Anaheim Ducks,Sami Vatanen,FI,D,18,2021,JYP Jr. (Finland Jr.),473,47,153,200,-5,212,,,,,,,37.8,vatansa01
+107,Florida Panthers,Garrett Wilson,CA,LW,18,2027,Owen Sound Attack (OHL),89,2,6,8,-6,47,,,,,,,-0.5,wilsoga01
+108,St. Louis Blues,Tyler Shattock,CA,RW,19,,Kamloops Blazers (WHL),,,,,,,,,,,,,,shattty01
+109,Montreal Canadiens,Alexander Avtsin,RU,RW,18,,Dynamo Moskva 2 (Russia-3),,,,,,,,,,,,,,avtsial01
+110,Nashville Predators,Nick Oliver,US,C/LW,18,,Roseau HS (High-MN),,,,,,,,,,,,,,oliveni01
+111,Calgary Flames,Henrik Bjorklund,SE,RW,18,,Farjestad BK (Sweden),,,,,,,,,,,,,,bjorkhe01
+112,Boston Bruins,Lane MacDermid,US,LW,20,2014,Windsor Spitfires (OHL),21,2,2,4,0,36,,,,,,,0.6,macdela01
+113,Vancouver Canucks,Jeremy Price,CA,D,18,,Nepean (CJHL),,,,,,,,,,,,,,priceje01
+114,New Jersey Devils,Seth Helgeson,US,D,18,2017,Sioux City Musketeers (USHL),50,1,3,4,1,50,,,,,,,1.8,helgese01
+115,Washington Capitals,Patrick Wey,US,D,18,2014,Waterloo Black Hawks (USHL),9,0,3,3,0,5,,,,,,,0.5,weypa01
+116,Minnesota Wild,Alex Fallstrom,SE,RW,19,,Shattuck-St. Mary's School (High-MN),,,,,,,,,,,,,,fallsal01
+117,Atlanta Thrashers,Eddie Pasquale,CA,G,18,2019,Saginaw Spirit (OHL),3,0,0,0,0,0,3,2,1,0,.882,3.96,0.3,pasqued01
+119,Chicago Blackhawks,Byron Froese,CA,C,18,2024,Everett Silvertips (WHL),141,7,13,20,-15,57,,,,,,,-0.2,froesby01
+120,Atlanta Thrashers,Ben Chiarot,CA,D,18,2027,Guelph Storm (OHL),837,51,139,190,-78,638,,,,,,,33.6,chiarbe01
+121,Pittsburgh Penguins,Nick Petersen,CA,RW,20,,Shawinigan Cataractes (QMJHL),,,,,,,,,,,,,,peterni01
+122,New York Islanders,Anton Klementyev,RU,D,19,2010,Lokomotiv Yaroslavl 2 (Russia-3),1,0,0,0,0,0,,,,,,,0.0,klemean01
+123,Pittsburgh Penguins,Alex Velischek,CA,D,18,,Delbarton School (High-NJ),,,,,,,,,,,,,,velisal01
+124,Colorado Avalanche,Kieran Millan,CA,G,20,,Boston University (H-East),,,,,,,,,,,,,,millaki01
+125,Atlanta Thrashers,Cody Sol,CA,D,18,,Saginaw Spirit (OHL),,,,,,,,,,,,,,solco01
+126,Los Angeles Kings,David Kolomatis,US,D,20,,Owen Sound Attack (OHL),,,,,,,,,,,,,,kolomda01
+127,New York Rangers,Roman Horak,CZ,C,18,2014,HC Mountfield (Czech),84,6,13,19,-3,16,,,,,,,1.3,horakro01
+128,Toronto Maple Leafs,Eric Knodel,US,D,19,,Philadelphia (USMAAA),,,,,,,,,,,,,,knodeer01
+129,Dallas Stars,Tomas Vincour,CZ,C,18,2015,Edmonton Oil Kings (WHL),95,7,10,17,-9,12,,,,,,,0.7,vincoto01
+130,Ottawa Senators,Mike Hoffman,CA,C/LW,19,2024,Drummondville Voltigeurs (QMJHL),745,228,259,487,-72,267,,,,,,,52.8,hoffmmi02
+131,Carolina Hurricanes,Matt Kennedy,CA,RW,20,,Guelph Storm (OHL),,,,,,,,,,,,,,kennema01
+132,Nashville Predators,Gabriel Bourque,CA,LW,18,2020,Baie-Comeau Drakkar (QMJHL),413,40,63,103,-18,75,,,,,,,7.1,bourqga01
+133,Edmonton Oilers,Olivier Roy,CA,G,18,,Cape Breton Screaming Eagles (QMJHL),,,,,,,,,,,,,,royol01
+134,Buffalo Sabres,Mark Adams,US,D,18,,Malden Catholic HS (High-MA),,,,,,,,,,,,,,adamsma01
+135,Florida Panthers,Corban Knight,CA,C,19,2019,Okotoks (AJHL),52,4,8,12,-3,4,,,,,,,0.8,knighco01
+136,Anaheim Ducks,Radoslav Illo,SK,C,19,,Tri-City Storm (USHL),,,,,,,,,,,,,,illora01
+137,Columbus Blue Jackets,Thomas Larkin,GB,D,18,,Phillps-Exeter Academy (High-NH),,,,,,,,,,,,,,larkith01
+138,Florida Panthers,Wade Megan,US,C,19,2019,South Kent Prep (High-CT),15,1,1,2,-3,2,,,,,,,0.0,meganwa01
+139,Montreal Canadiens,Gabriel Dumont,CA,C,18,2020,Drummondville Voltigeurs (QMJHL),90,4,5,9,0,48,,,,,,,0.0,dumonga01
+140,New York Rangers,Scott Stajcer,CA,G,18,,Owen Sound Attack (OHL),,,,,,,,,,,,,,stajcsc01
+141,Calgary Flames,Spencer Bennett,CA,LW,18,,Surrey (BCHL),,,,,,,,,,,,,,bennesp01
+142,Philadelphia Flyers,Nic Riopel,CA,G,20,,Moncton Wildcats (QMJHL),,,,,,,,,,,,,,riopeni01
+143,Vancouver Canucks,Peter Andersson,SE,D,18,,Frolunda HC Jr. (Sweden Jr.),,,,,,,,,,,,,,anderpe04
+144,New Jersey Devils,Derek Rodwell,CA,LW,19,,Okotoks (AJHL),,,,,,,,,,,,,,rodwede01
+145,Washington Capitals,Brett Flemming,CA,D,18,,Mississauga St. Michael's Majors (OHL),,,,,,,,,,,,,,flemmbr01
+146,Ottawa Senators,Jeff Costello,US,LW,18,,Cedar Rapids Roughriders (USHL),,,,,,,,,,,,,,costeje01
+147,San Jose Sharks,Phil Varone,CA,C,18,2019,London Knights (OHL),97,8,9,17,-20,26,,,,,,,0.4,varonph01
+148,Tampa Bay Lightning,Michael Zador,CA,G,18,,Oshawa Generals (OHL),,,,,,,,,,,,,,zadormi01
+149,Chicago Blackhawks,Marcus Kruger,SE,C,19,2019,Djurgardens IF Jr. (Sweden Jr.),520,38,85,123,5,234,,,,,,,5.8,krugema01
+150,Detroit Red Wings,Nick Jensen,US,D,18,2027,Green Bay Gamblers (USHL),697,27,147,174,33,166,,,,,,,35.7,jenseni02
+151,Pittsburgh Penguins,Andy Bathgate,CA,C,18,,Belleville Bulls (OHL),,,,,,,,,,,,,,bathgan02
+152,New York Islanders,Anders Lee,US,C,19,2027,Edina HS (High-MN),957,314,254,568,21,560,,,,,,,67.7,leean01
+153,Philadelphia Flyers,Dave Labrecque,CA,C,19,,Shawinigan Cataractes (QMJHL),,,,,,,,,,,,,,labreda01
+154,Colorado Avalanche,Brandon Maxwell,US,G,18,,USA National Jr. Team (USDP/NAHL),,,,,,,,,,,,,,maxwebr03
+155,Atlanta Thrashers,Jimmy Bubnick,CA,C,18,,Kamloops Blazers (WHL),,,,,,,,,,,,,,bubniji01
+156,Los Angeles Kings,Michael Pelech,CA,C/LW,19,,Mississauga St. Michael's Majors (OHL),,,,,,,,,,,,,,pelecmi01
+157,Phoenix Coyotes,Evan Bloodoff,CA,LW,18,,Kelowna Rockets (WHL),,,,,,,,,,,,,,bloodev01
+158,Toronto Maple Leafs,Jerry D'Amigo,US,RW,18,2015,USA U-18 Development Team (USDP/NAHL),31,1,2,3,-5,2,,,,,,,-0.2,damigje01
+159,Dallas Stars,Curtis McKenzie,CA,LW,18,2018,Penticton (BCHL),99,10,13,23,-1,131,,,,,,,1.7,mckencu01
+160,Ottawa Senators,Corey Cowick,CA,LW,20,,Ottawa 67's (OHL),,,,,,,,,,,,,,cowicco01
+161,Minnesota Wild,Darcy Kuemper,CA,G,19,2027,Red Deer Rebels (WHL),508,0,9,9,0,58,508,239,167,69,.912,2.59,90.2,kuempda01
+162,Tampa Bay Lightning,Jaroslav Janus,SK,G,19,,Erie Otters (OHL),,,,,,,,,,,,,,janusja01
+163,Minnesota Wild,Jere Sallinen,FI,RW,18,,Blues Jr. (Finland Jr.),,,,,,,,,,,,,,sallije01
+164,Buffalo Sabres,Connor Knapp,US,G,19,2014,Miami (Ohio) (CCHA),2,0,1,1,,0,2,0,0,1,.875,3.14,0.0,knappco01
+165,Florida Panthers,Scott Timmins,CA,C,20,2013,Windsor Spitfires (OHL),24,1,0,1,-10,12,,,,,,,-0.6,timmisc01
+166,Anaheim Ducks,Scott Valentine,CA,D,18,,Oshawa Generals (OHL),,,,,,,,,,,,,,valensc01
+167,Columbus Blue Jackets,Anton Blomqvist,SE,D,19,,Malmo Jr. (Sweden Jr.),,,,,,,,,,,,,,blomqan01
+168,St. Louis Blues,David Shields,US,D,18,,Erie Otters (OHL),,,,,,,,,,,,,,shielda01
+169,Montreal Canadiens,Dustin Walsh,CA,C,18,,Kingston (OJHL),,,,,,,,,,,,,,walshdu01
+170,New York Rangers,Dan Maggio,CA,D,18,,Sudbury Wolves (OHL),,,,,,,,,,,,,,maggida01
+171,Calgary Flames,Joni Ortio,FI,G,18,2016,TPS Jr. (Finland Jr.),37,0,2,2,0,2,37,15,15,5,.901,2.66,4.0,ortiojo01
+172,Philadelphia Flyers,Eric Wellwood,CA,LW,19,2013,Windsor Spitfires (OHL),31,5,5,10,13,4,,,,,,,1.6,wellwer01
+173,Vancouver Canucks,Joe Cannata,US,G,19,,Merrimack (H-East),,,,,,,,,,,,,,cannajo01
+174,New Jersey Devils,Ashton Bernard,CA,LW,19,,Shawinigan Cataractes (QMJHL),,,,,,,,,,,,,,bernaas01
+175,Washington Capitals,Garrett Mitchell,CA,RW,18,2017,Regina Pats (WHL),1,0,0,0,0,0,,,,,,,0.0,mitchga01
+176,Boston Bruins,Tyler Randell,CA,RW,18,2016,Kitchener Rangers (OHL),27,6,0,6,-2,47,,,,,,,0.9,randety01
+177,Chicago Blackhawks,David Pacan,CA,C,18,,Cumberland (CJHL),,,,,,,,,,,,,,pacanda01
+178,Carolina Hurricanes,Rasmus Rissanen,FI,D,18,2015,KalPa Jr. (Finland Jr.),6,0,0,0,-5,4,,,,,,,-0.2,rissara01
+179,Los Angeles Kings,Brandon Kozun,US,RW,19,2015,Calgary Hitmen (WHL),20,2,2,4,-3,6,,,,,,,0.3,kozunbr01
+180,Detroit Red Wings,Mitch Callahan,US,RW,18,2017,Kelowna Rockets (WHL),5,0,0,0,0,0,,,,,,,-0.1,callami01
+181,Pittsburgh Penguins,Viktor Ekbom,SE,D,20,,IK Oskarshamn (Sweden-2),,,,,,,,,,,,,,ekbomvi01
+182,Minnesota Wild,Erik Haula,FI,LW,18,2027,Shattuck-St. Mary's School (High-MN),870,172,215,387,32,469,,,,,,,37.9,haulaer01
+183,Tampa Bay Lightning,Kirill Gotovets,BY,D,18,,Shattuck-St. Mary's School (High-MN),,,,,,,,,,,,,,gotovki01
+184,Colorado Avalanche,Gus Young,US,D,18,,Noble & Greenough School (High-MA),,,,,,,,,,,,,,younggu01
+185,Atlanta Thrashers,Levko Koper,CA,LW,18,,Spokane Chiefs (WHL),,,,,,,,,,,,,,koperle01
+186,Los Angeles Kings,Jordan Nolan,CA,C,20,2019,Soo Greyhounds (OHL),375,24,28,52,-24,347,,,,,,,2.4,nolanjo01
+187,Vancouver Canucks,Steven Anthony,CA,LW,18,,Saint John Sea Dogs (QMJHL),,,,,,,,,,,,,,anthost01
+188,Toronto Maple Leafs,Barron Smith,US,D,18,,Peterborough Petes (OHL),,,,,,,,,,,,,,smithba02
+189,San Jose Sharks,Marek Viedensky,SK,C,19,,Prince George Cougars (WHL),,,,,,,,,,,,,,viedema01
+190,Ottawa Senators,Brad Peltz,US,LW,19,,Avon Old Farms School (High-CT),,,,,,,,,,,,,,peltzbr01
+191,Ottawa Senators,Michael Sdao,US,D,20,,Lincoln Stars (USHL),,,,,,,,,,,,,,sdaomi01
+192,Nashville Predators,Cam Reid,CA,C,18,,Westside (BCHL),,,,,,,,,,,,,,reidca01
+193,Minnesota Wild,Anthony Hamburg,US,C,18,,Dallas (T1EHL 18U),,,,,,,,,,,,,,hambuan01
+194,Buffalo Sabres,Maxime Legault,CA,RW,20,,Shawinigan Cataractes (QMJHL),,,,,,,,,,,,,,legauma01
+195,Chicago Blackhawks,Paul Phillips,US,D,18,,Cedar Rapids Roughriders (USHL),,,,,,,,,,,,,,phillpa01
+196,Philadelphia Flyers,Oliver Lauridsen,DK,D,20,2015,St. Cloud State (WCHA),16,2,1,3,-1,44,,,,,,,0.8,lauriol01
+197,Columbus Blue Jackets,Kyle Neuber,CA,RW,20,,Mississauga St. Michael's Majors (OHL),,,,,,,,,,,,,,neubeky01
+198,Los Angeles Kings,Nic Dowd,US,C,19,2027,Wenatchee Wild (NAHL),690,91,112,203,11,409,,,,,,,15.5,dowdni01
+199,Montreal Canadiens,Michael Cichy,US,C,19,,Indiana Ice (USHL),,,,,,,,,,,,,,cichymi01
+200,New York Rangers,Mikhail Pashnin,RU,D,20,,Mechel Chelyabinsk (Russia-2),,,,,,,,,,,,,,pashnmi01
+201,Calgary Flames,Gaelan Patterson,CA,C,19,,Saskatoon Blades (WHL),,,,,,,,,,,,,,pattega01
+202,St. Louis Blues,Max Tardy,US,C,18,,Duluth East HS (High-MN),,,,,,,,,,,,,,tardyma01
+203,Atlanta Thrashers,Jordan Samuels-Thomas,US,LW,19,,Waterloo Black Hawks (USHL),,,,,,,,,,,,,,samuejo01
+204,New Jersey Devils,Curtis Gedig,CA,D,18,,Cowichan Valley (BCHL),,,,,,,,,,,,,,gedigcu01
+205,Washington Capitals,Benjamin Casavant,CA,LW,18,,Prince Edward Island Rocket (QMJHL),,,,,,,,,,,,,,casavbe01
+206,Boston Bruins,Ben Sexton,CA,C,18,2018,Nepean (CJHL),2,0,0,0,-1,0,,,,,,,-0.1,sextobe01
+207,San Jose Sharks,Dominik Bielke,DE,D,18,,Eisbaren Berlin (Germany),,,,,,,,,,,,,,bielkdo01
+208,Carolina Hurricanes,Tommi Kivisto,FI,D,18,,Red Deer Rebels (WHL),,,,,,,,,,,,,,kivisto01
+209,Chicago Blackhawks,David Gilbert,CA,C,18,,Quebec Remparts (QMJHL),,,,,,,,,,,,,,gilbeda01
+210,Detroit Red Wings,Adam Almqvist,SE,D,18,2014,HV71 Jr. (Sweden Jr.),2,1,0,1,-1,0,,,,,,,0.2,almqvad01
+211,Montreal Canadiens,Petteri Simila,FI,G,19,,Karpat Jr. (Finland Jr.),,,,,,,,,,,,,,similpe01
